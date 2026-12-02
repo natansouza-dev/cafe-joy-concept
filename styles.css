@@ -139,7 +139,7 @@ h1 { font-size: clamp(2.6rem, 6.6vw, 5.2rem); font-weight: 800; }
 .hours tr.today td { background: var(--sun); border-bottom-color: transparent; }
 .hours tr.today td:first-child { border-radius: 14px 0 0 14px; }
 .hours tr.today td:last-child { border-radius: 0 14px 14px 0; }
-.today-tag { font: 600 1.2rem var(--hand); margin-left: .5rem; color: var(--berry-ink); }
+.today-tag { font: 600 1.2rem var(--hand); margin-left: .5rem; color: #9a2048; }
 
 /* Visit */
 .visit { background: var(--espresso); color: var(--cream); padding: 6rem 0; }
