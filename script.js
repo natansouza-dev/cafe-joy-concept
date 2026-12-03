@@ -100,4 +100,18 @@
   const cup = document.getElementById("cup");
   const pour = new IntersectionObserver((en) => { if (en[0].isIntersecting) { fill("cappuccino"); pour.disconnect(); } }, { threshold: .3 });
   if (reduceMotion) fill("cappuccino"); else pour.observe(cup);
+
+  // Photo gallery: tap a photo to see it larger
+  const lb = document.getElementById("lightbox");
+  if (lb && lb.showModal) {
+    const lbImg = lb.querySelector("img"), lbCap = lb.querySelector(".lb-cap");
+    document.querySelectorAll(".ph-btn").forEach((b) => b.addEventListener("click", () => {
+      const img = b.querySelector("img"), cap = b.closest("figure").querySelector("figcaption");
+      lbImg.src = b.dataset.full; lbImg.alt = img.alt;
+      lbCap.textContent = cap.innerText.replace(/\n+/g, " · ");
+      lb.showModal();
+    }));
+    lb.querySelector(".lb-close").addEventListener("click", () => lb.close());
+    lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+  }
 })();
