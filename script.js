@@ -59,7 +59,7 @@
   // Drink picker: each drink fills the glass with its own layers (bottom to top)
   const DRINKS = {
     cappuccino: { name: "Cappuccino", desc: "Espresso, steamed milk and a thick cap of foam. The classic.", price: "Regular £3.70 · Large £4.50", pair: "a slice of cake from the counter", layers: [70, 70, 0, 80] },
-    latte: { name: "Caramel latte", desc: "Smooth espresso, lots of milk and a sweet ribbon of caramel.", price: "Latte £3.70 + caramel syrup 70p", pair: "something sweet, or a slow morning", layers: [50, 120, 30, 20] },
+    latte: { name: "Caramel latte", desc: "Smooth espresso, lots of milk and a sweet ribbon of caramel.", price: "Latte £3.70 + caramel flavouring 70p", pair: "something sweet, or a slow morning", layers: [50, 120, 30, 20] },
     choc: { name: "Hot chocolate", desc: "Rich, warm and comforting. Perfect for a grey London afternoon.", price: "Regular £3.00 · Large £3.70", pair: "a cosy corner and a good book", layers: [0, 0, 40, 170] },
     tea: { name: "Tea", desc: "A proper cup of tea, the way you like it. Milk on the side.", price: "English breakfast £2.20 · Herbal £2.40", pair: "a sandwich at lunchtime", layers: [0, 160, 20, 0] },
   };
